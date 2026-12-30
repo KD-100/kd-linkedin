@@ -1,0 +1,22 @@
+{
+  "manifestVersion": 1,
+  "id": "linkedin",
+  "name": "LinkedIn (unofficial)",
+  "version": "0.1.0",
+  "description": "Read and search LinkedIn, and draft posts, messages and comments that you send yourself, through LinkedIn's own site in a window. Not made or approved by LinkedIn. Agents see nothing until you open it to them.",
+  "category": "communication",
+  "enabledByDefault": false,
+  "tab": {
+    "title": "LinkedIn",
+    "description": "Open LinkedIn, and check what agents drafted.",
+    "icon": "project",
+    "page": "page.html"
+  },
+  "settingsPage": "page.html",
+  "mcp": {
+    "command": "/bin/sh",
+    "args": [
+      "${extensionDir}/run.sh"
+    ]
+  }
+}
